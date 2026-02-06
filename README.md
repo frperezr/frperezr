@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hey, I'm Francisco 👋
 
-<!--
-**frperezr/frperezr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Architect building AI infrastructure tools at [Kraklabs](https://kraklabs.com).
 
-Here are some ideas to get you started:
+### What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[MIE](https://github.com/kraklabs/mie)** — Shared memory for AI agents. One knowledge graph that Claude, Cursor, and ChatGPT can all read and write to.
+- **[CIE](https://github.com/kraklabs/cie)** — Code Intelligence Engine. Semantic search and call graph analysis for your codebase via MCP.
+
+### Stack
+
+Go · Node.js · Kubernetes · AWS · PostgreSQL · CozoDB
+
+### Connect
+
+- [LinkedIn](https://linkedin.com/in/fjperezr)
+- [Blog](https://kraklabs.com/blog)
+- [X/Twitter](https://x.com/kraklabs)
