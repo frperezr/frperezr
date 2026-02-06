@@ -1,6 +1,6 @@
 ## Hey, I'm Francisco 👋
 
-Software Architect building AI infrastructure tools at [Kraklabs](https://kraklabs.com).
+Software Architect with 8+ years building distributed systems. Currently focused on AI infrastructure tools at [Kraklabs](https://kraklabs.com).
 
 ### What I'm working on
 
@@ -9,7 +9,11 @@ Software Architect building AI infrastructure tools at [Kraklabs](https://krakla
 
 ### Stack
 
-Go · Node.js · Kubernetes · AWS · PostgreSQL · CozoDB
+**Languages:** Go · TypeScript · Node.js · Python
+**Infrastructure:** Kubernetes · AWS · Terraform · Argo CD
+**Databases:** PostgreSQL · MongoDB · CozoDB · Redis
+**ML/Deep Learning:** PyTorch · TensorFlow · Scikit-learn · Pandas · NumPy
+**LLMs/GenAI:** MCP · Ollama · LangChain · RAG · Vector DBs · Fine-tuning
 
 ### Connect
 
