@@ -10,9 +10,13 @@ Software Architect with 8+ years building distributed systems. Currently focused
 ### Stack
 
 **Languages:** Go · TypeScript · Node.js · Python
+
 **Infrastructure:** Kubernetes · AWS · Terraform · Argo CD
+
 **Databases:** PostgreSQL · MongoDB · CozoDB · Redis
+
 **ML/Deep Learning:** PyTorch · TensorFlow · Scikit-learn · Pandas · NumPy
+
 **LLMs/GenAI:** MCP · Ollama · LangChain · RAG · Vector DBs · Fine-tuning
 
 ### Connect
